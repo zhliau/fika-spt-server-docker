@@ -12,8 +12,8 @@ RUN apt update && apt install -y --no-install-recommends \
     jq \
     dos2unix
 
-ARG SPT_VERSION=4.1.6-40743-731d7a2
-ARG FIKA_VERSION=2.4.2
+ARG SPT_VERSION=4.1.7-40743-2ef1a5a
+ARG FIKA_VERSION=2.4.3
 ARG SPT_RELEASE_URL=https://mirror.sp-tushonka.com/builds
 ENV SPT_VERSION=$SPT_VERSION
 ENV FIKA_VERSION=$FIKA_VERSION

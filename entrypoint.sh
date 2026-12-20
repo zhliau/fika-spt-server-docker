@@ -9,7 +9,7 @@ gid=${GID:-1000}
 backup_dir_name=${BACKUP_DIR:-backups}
 backup_dir=$mounted_dir/$backup_dir_name
 
-spt_version=${SPT_VERSION:-4.1.6-40743-731d7a2}
+spt_version=${SPT_VERSION:-4.1.7-40743-2ef1a5a}
 spt_version=$(echo $spt_version | cut -d '-' -f 1)
 spt_backup_dir=$backup_dir/spt/$(date +%Y%m%dT%H%M)
 # if force spt version, ignore all version checks and disable user folder backup
@@ -25,7 +25,7 @@ enable_spt_listen_on_all_networks=${LISTEN_ALL_NETWORKS:-false}
 spt_release_url=${SPT_RELEASE_URL:-https://mirror.sp-tushonka.com/builds}
 
 
-fika_version=${FIKA_VERSION:-2.4.2}
+fika_version=${FIKA_VERSION:-2.4.3}
 fika_mode=${FIKA_MODE:-disabled}
 fika_backup_dir=$backup_dir/fika/$(date +%Y%m%dT%H%M)
 fika_config_path=assets/configs/fika.jsonc
