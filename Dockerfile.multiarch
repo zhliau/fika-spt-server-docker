@@ -8,7 +8,7 @@
 # TARGETARCH below still refers to the platform being built for.
 FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS builder
 
-ARG SPT_VERSION=4.1.6-40743-731d7a2
+ARG SPT_VERSION=5.0.0-48982-6f2bddd
 ARG SPT_RELEASE_URL=https://mirror.sp-tushonka.com/builds
 ARG SPT_SOURCE_REPO=https://github.com/SP-Tushonka/server-csharp.git
 ARG TARGETARCH
@@ -122,8 +122,8 @@ RUN apt update && apt install -y --no-install-recommends \
 # The entrypoint calls 7zz, link it to whichever 7z binary the image provides
 RUN command -v 7zz || ln -s "$(command -v 7z || command -v 7za || command -v 7zr)" /usr/local/bin/7zz
 
-ARG SPT_VERSION=4.1.6-40743-731d7a2
-ARG FIKA_VERSION=2.4.2
+ARG SPT_VERSION=5.0.0-48982-6f2bddd
+ARG FIKA_VERSION=3.0.0
 ARG SPT_RELEASE_URL=https://mirror.sp-tushonka.com/builds
 ARG TARGETARCH
 ENV SPT_VERSION=$SPT_VERSION
